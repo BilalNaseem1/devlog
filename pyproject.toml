@@ -44,7 +44,8 @@ ignore = ["ANN101", "ANN102"]
 strict = true
 python_version = "3.12"
 mypy_path = "src"
-files = ["src", "tests"]
+files = ["src/devlog/", "tests"]
+explicit_package_bases = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
